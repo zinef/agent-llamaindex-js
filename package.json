@@ -1,0 +1,14 @@
+{
+  "name": "local-agent-llamaindex",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "llamaindex": "latest",
+    "@llamaindex/ollama": "latest",
+    "@llamaindex/workflow": "latest",
+    "zod": "latest"
+  }
+}
